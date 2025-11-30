@@ -15,8 +15,7 @@ import { Button } from "../components/ui/Button";
 import { useTheme } from "../hooks/useTheme";
 import { useNavigate } from "react-router-dom";
 
-// Nên move vào file config/env
-const BACKEND_URL = "https://localhost:7135";
+const BACKEND_URL = import.meta.env.VITE_API_URL || "https://localhost:7135";
 
 export default function LoginPage() {
   const navigate = useNavigate();
